@@ -1,0 +1,501 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+
+window {
+    background: #101012;
+    color: #f5f5f7;
+}
+
+.navigation {
+    background: #1c1c1e;
+    border-right: 1px solid rgba(255,255,255,0.035);
+    padding: 22px 16px;
+}
+
+.traffic-lights {
+    padding: 2px 4px 0px 4px;
+}
+
+.traffic-lights button {
+    min-width: 13px;
+    min-height: 13px;
+    padding: 0;
+    margin: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(0,0,0,0.12);
+    box-shadow: none;
+    transition: 150ms ease;
+}
+
+.traffic-close {
+    background: #ff5f57;
+}
+
+.traffic-minimize {
+    background: #febc2e;
+}
+
+.traffic-maximize {
+    background: #28c840;
+}
+
+.traffic-close:hover {
+    background: #ff8079;
+}
+
+.traffic-minimize:hover {
+    background: #ffd05b;
+}
+
+.traffic-maximize:hover {
+    background: #50dd65;
+}
+
+.brand {
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -1.8px;
+    color: #f5f5f7;
+    margin-left: 12px;
+}
+
+.brand-subtitle {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    color: #77777c;
+    margin-left: 12px;
+}
+
+.nav-button {
+    background: transparent;
+    color: #a1a1a6;
+    border-radius: 9px;
+    padding: 11px 15px;
+    font-size: 13px;
+    font-weight: 500;
+    box-shadow: none;
+    border: none;
+    transition: 180ms ease;
+}
+
+.nav-button:hover {
+    background: rgba(255,255,255,0.055);
+    color: #ffffff;
+}
+
+.nav-active {
+    background: rgba(255,255,255,0.09);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.main-content {
+    padding: 42px 44px;
+    background: #101012;
+}
+
+.page-title {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -1.6px;
+    color: #f5f5f7;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 650;
+    letter-spacing: -0.8px;
+    color: #f5f5f7;
+}
+
+.muted {
+    color: #86868b;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #303b4d 0%,
+        #252937 35%,
+        #1c1c23 70%,
+        #161619 100%
+    );
+
+    border-radius: 26px;
+    padding: 46px;
+    border: 1px solid rgba(255,255,255,0.055);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+.hero-title {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: #ffffff;
+}
+
+.hero-caption {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.4px;
+    color: #a9abb7;
+}
+
+.hero-description {
+    color: #a1a1aa;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.primary-button {
+    background: #f5f5f7;
+    color: #141414;
+    border-radius: 12px;
+    padding: 13px 26px;
+    font-size: 13px;
+    font-weight: 650;
+    border: none;
+    box-shadow: none;
+    transition: 180ms ease;
+}
+
+.primary-button:hover {
+    background: #ffffff;
+    box-shadow: 0 4px 18px rgba(255,255,255,0.12);
+}
+
+.primary-button:active {
+    background: #d1d1d6;
+}
+
+.secondary-button {
+    background: rgba(255,255,255,0.065);
+    color: #d1d1d6;
+    border-radius: 10px;
+    padding: 9px 17px;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    box-shadow: none;
+    transition: 180ms ease;
+}
+
+.secondary-button:hover {
+    background: rgba(255,255,255,0.13);
+    color: white;
+}
+
+.media-card {
+    background: transparent;
+    border: none;
+    border-radius: 17px;
+    padding: 7px;
+    box-shadow: none;
+    transition: 200ms ease;
+}
+
+.media-card:hover {
+    background: rgba(255,255,255,0.045);
+}
+
+.artwork {
+    background: linear-gradient(
+        145deg,
+        #303038,
+        #1b1b20
+    );
+
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.045);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 200ms ease;
+}
+
+.media-card:hover .artwork {
+    border-color: rgba(255,255,255,0.18);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.45);
+}
+
+.artwork image {
+    color: #66666e;
+}
+
+.card-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f5f5f7;
+    margin-top: 3px;
+}
+
+.card-subtitle {
+    font-size: 12px;
+    font-weight: 400;
+    color: #86868b;
+}
+
+.search {
+    background: rgba(255,255,255,0.055);
+    color: #f5f5f7;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.045);
+    padding: 8px 12px;
+    font-size: 13px;
+    box-shadow: none;
+    transition: 180ms ease;
+}
+
+.search:focus-within {
+    background: rgba(255,255,255,0.085);
+    border-color: rgba(255,255,255,0.16);
+}
+
+.empty-state {
+    padding: 60px;
+    color: #86868b;
+}
+
+scrollbar {
+    background: transparent;
+}
+
+scrollbar slider {
+    background: rgba(255,255,255,0.12);
+    border-radius: 10px;
+    min-width: 5px;
+    min-height: 5px;
+}
+
+scrollbar slider:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+flowboxchild {
+    padding: 0;
+    background: transparent;
+}
+
+flowboxchild:selected {
+    background: transparent;
+}
+
+separator {
+    background: rgba(255,255,255,0.04);
+}
+
+tooltip {
+    background: #29292d;
+    color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+.artwork-badge {
+    background: rgba(0,0,0,0.58);
+    color: rgba(255,255,255,0.95);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 6px;
+    padding: 5px 8px;
+}
+
+.card-play-icon {
+    background: rgba(255,255,255,0.94);
+    color: #141414;
+    border-radius: 50%;
+    padding: 16px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+}
+
+.artwork-menu contents {
+    background: #29292e;
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 13px;
+    padding: 7px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.artwork-menu button {
+    background: transparent;
+    color: #f5f5f7;
+    border-radius: 7px;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.artwork-menu button:hover {
+    background: rgba(255,255,255,0.10);
+}
+
+.media-card:hover .card-title {
+    color: #ffffff;
+}
+
+.media-card:hover .artwork {
+    border-color: rgba(255,255,255,0.30);
+}
+
+.add-artwork {
+    background: rgba(0,0,0,0.55);
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0;
+    font-size: 21px;
+    font-weight: 400;
+    box-shadow: none;
+    transition: 180ms ease;
+}
+
+.add-artwork:hover {
+    background: #ffffff;
+    color: #111111;
+}
+
+.artwork {
+    border-radius: 12px;
+}
+
+.artwork-badge {
+    opacity: 0;
+    transition: 180ms ease;
+}
+
+.media-card:hover .artwork-badge {
+    opacity: 1;
+}
+
+.media-card {
+    padding: 6px;
+    border-radius: 14px;
+}
+
+.media-card:hover {
+    background: rgba(255,255,255,0.045);
+}
+.media-card {
+    padding: 6px;
+    background: transparent;
+    border: none;
+    border-radius: 14px;
+    box-shadow: none;
+}
+
+.artwork {
+    border-radius: 12px;
+    border: none;
+}
+
+.artwork picture {
+    border-radius: 12px;
+}
+
+.media-card:hover {
+    background: rgba(255,255,255,0.055);
+}
+
+.add-artwork {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.65);
+    color: white;
+    font-size: 20px;
+    box-shadow: none;
+}
+
+.add-artwork:hover {
+    background: white;
+    color: black;
+}
+
+.card-title {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.card-subtitle {
+    font-size: 12px;
+    color: #86868b;
+}
+
+flowboxchild {
+    padding: 0;
+    background: transparent;
+}
+.watch-progress {
+    min-height: 4px;
+    margin-top: -3px;
+    margin-bottom: -3px;
+}
+
+.watch-progress trough {
+    min-height: 4px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 10px;
+    border: none;
+    box-shadow: none;
+}
+
+.watch-progress progress {
+    min-height: 4px;
+    background: #f5f5f7;
+    border-radius: 10px;
+    border: none;
+    box-shadow: none;
+}
+.continue-section {
+    margin-top: 12px;
+    margin-bottom: 24px;
+}
+
+.continue-section .media-card {
+    padding: 5px;
+}
+
+.continue-section .card-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.continue-section .card-subtitle {
+    font-size: 12px;
+    color: #98989d;
+}
+
+.continue-section scrollbar.horizontal {
+    min-height: 5px;
+}
+
+.continue-section scrollbar.horizontal slider {
+    min-height: 4px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.12);
+}
+.media-card {
+    min-width: 0;
+    min-height: 0;
+    padding: 6px;
+}
+
+.artwork {
+    min-width: 0;
+    min-height: 0;
+}
+
+flowboxchild {
+    min-width: 0;
+    padding: 0;
+}
+
+.card-title,
+.card-subtitle {
+    min-width: 0;
+}

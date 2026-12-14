@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MPV Apple TV
+Comment=A modern personal media library and video player
+Exec=mpv-appletv
+Icon=mpv-appletv
+Terminal=false
+Categories=AudioVideo;Video;Player;
+Keywords=MPV;Movies;Series;Media;Player;
+StartupNotify=true
